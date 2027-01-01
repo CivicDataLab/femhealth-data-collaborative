@@ -4,30 +4,30 @@
 
 # Data handling (all use cases)
 pandas==2.3.3
-numpy==2.5.4
+numpy==2.6.0
 python-dateutil==2.9.0.post0
 openpyxl==3.1.5  # reading .xlsx sources
 
 # Query engine reference builders (analytics/*/query_engine_reference/scripts)
-duckdb==2.0.0
+duckdb==2.0.1
 
 # Geospatial: district geotagging, map layers, DRIMS exploration
-geopandas==1.2.0
+geopandas==1.2.1
 shapely==2.2.0
 geojson-validator==0.7.0
 
 # Name matching and notebook helpers (Superset prep, DRIMS notebooks)
 fuzzywuzzy==0.18.0
-python-Levenshtein==0.27.5  # speeds up fuzzywuzzy
+python-Levenshtein==0.28.0  # speeds up fuzzywuzzy
 flatten-json==0.1.14
-scikit-learn==1.9.1
+scikit-learn==1.10.0
 scipy==1.18.1
 
 # Tender scraper (analytics/Assam_MCH_analysis/TENDERS/scripts/scraper)
 # Also needs Google Chrome with a matching chromedriver, and the Tesseract
 # OCR engine installed on the system (e.g. `brew install tesseract`).
 requests==2.34.2
-urllib3==2.8.0
-selenium==4.52.0
+urllib3==2.8.1
+selenium==4.55.0
 pytesseract==0.3.13
 pillow==10.4.0
